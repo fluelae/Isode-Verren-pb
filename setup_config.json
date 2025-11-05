@@ -1,0 +1,19 @@
+{
+    "1412106526914773022": {
+        "overview_channel": 1412106526914773025,
+        "rules_channel": 1412459748145500160,
+        "roles_channel": 1412466022555844829,
+        "rule_type": "builtin",
+        "ticket_category_id": 1433139575181545573,
+        "archive_category_id": 1433139646593765537
+    },
+    "1424422926010286284": {
+        "overview_channel": 1425152387806658560,
+        "rules_channel": 1426601656493019229,
+        "roles_channel": 1426601698067222601,
+        "admin_roles": [
+            1428033114764218438
+        ]
+    },
+    "archive_category_id": 1431974521597857898
+}
